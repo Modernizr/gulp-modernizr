@@ -24,11 +24,12 @@
     "vinyl": "^3.0.1"
   },
   "devDependencies": {
-    "chai": "^4.5.0",
-    "eslint": "^8.57.1",
-    "eslint-config-gulp": "^5.0.1",
+    "chai": "^6.3.0",
+    "eslint": "^10.16.0",
+    "eslint-config-gulp": "^7.0.0",
+    "globals": "^17.15.0",
     "gulp": "^5.0.1",
-    "mocha": "^11.7.5"
+    "mocha": "^12.0.3"
   },
   "engines": {
     "node": ">=18"
@@ -43,5 +44,17 @@
     "eslint": "eslint *.js test/*.js",
     "eslint:fix": "eslint --fix *.js test/*.js",
     "test": "mocha test/runner.js"
+  },
+  "overrides": {
+    "modernizr": {
+      "markdown-it": "^14.3.3"
+    },
+    "mocha": {
+      "glob": "^14.0.7",
+      "minimatch": "^11.0.10"
+    },
+    "customizr": {
+      "glob": "^14.0.7"
+    }
   }
 }

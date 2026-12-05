@@ -1,4 +1,4 @@
-var Mocha = require('mocha');
+var Mocha = require('mocha').Mocha;
 
 var mocha = new Mocha({
   setup: 'bdd',
